@@ -1,8 +1,8 @@
-# 📦 Sistema de Controle de Estoque em C++
+# Sistema de Controle de Estoque em C++
 
 Projeto simples em C++ para controle de produtos em um pequeno estoque. O usuário pode adicionar produtos, visualizar todos os itens cadastrados, com entradas validadas e interação via terminal (console).
 
-## ✅ Funcionalidades
+## Funcionalidades
 
 - Adicionar produtos com:
   - Código (pode conter letras e números)
@@ -11,11 +11,11 @@ Projeto simples em C++ para controle de produtos em um pequeno estoque. O usuár
 - Listar todos os produtos cadastrados
 - Validação robusta de entradas (sem risco de travamento ou loop infinito)
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - Linguagem: **C++**
 - Compilador: **G++ (via MinGW no Windows)**
 - Editor recomendado: **VS Code**
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
